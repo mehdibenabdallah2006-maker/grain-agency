@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grain — Web Design Agency</title>
+  <meta name="description" content="Grain is a creative web design agency crafting bold digital experiences, brands, and products for ambitious companies.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="navbar">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+          <circle cx="16" cy="16" r="6" fill="currentColor"/>
+        </svg>
+        <span>Grain</span>
+      </a>
+      <div class="nav__links" id="navLinks">
+        <a href="#work" class="nav__link">Work</a>
+        <a href="#services" class="nav__link">Services</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#contact" class="nav__link nav__link--cta">Let's Talk</a>
+      </div>
+      <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero__content">
+      <div class="hero__badge reveal">
+        <span class="hero__badge-dot"></span>
+        Available for new projects — 2026
+      </div>
+      <h1 class="hero__title">
+        <span class="word-wrap"><span class="word reveal-word">We</span></span>
+        <span class="word-wrap"><span class="word reveal-word">Design</span></span>
+        <span class="word-wrap"><span class="word reveal-word">Digital</span></span>
+        <br class="hero__br">
+        <span class="word-wrap"><span class="word reveal-word">Experiences</span></span>
+        <span class="word-wrap"><span class="word reveal-word accent-text">That</span></span>
+        <span class="word-wrap"><span class="word reveal-word accent-text">Matter</span></span>
+      </h1>
+      <p class="hero__subtitle reveal">
+        We're a creative studio specializing in web design, branding, and development for brands that want to stand out.
+      </p>
+      <div class="hero__actions reveal">
+        <a href="#work" class="btn btn--primary">View Our Work</a>
+        <a href="#contact" class="btn btn--ghost">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero__scroll reveal">
+      <div class="hero__scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <div class="marquee__content">
+        <span>Nike</span><span class="marquee__dot">●</span>
+        <span>Spotify</span><span class="marquee__dot">●</span>
+        <span>Airbnb</span><span class="marquee__dot">●</span>
+        <span>Stripe</span><span class="marquee__dot">●</span>
+        <span>Notion</span><span class="marquee__dot">●</span>
+        <span>Figma</span><span class="marquee__dot">●</span>
+        <span>Vercel</span><span class="marquee__dot">●</span>
+        <span>Linear</span><span class="marquee__dot">●</span>
+        <span>Arc</span><span class="marquee__dot">●</span>
+        <span>Framer</span><span class="marquee__dot">●</span>
+      </div>
+      <div class="marquee__content" aria-hidden="true">
+        <span>Nike</span><span class="marquee__dot">●</span>
+        <span>Spotify</span><span class="marquee__dot">●</span>
+        <span>Airbnb</span><span class="marquee__dot">●</span>
+        <span>Stripe</span><span class="marquee__dot">●</span>
+        <span>Notion</span><span class="marquee__dot">●</span>
+        <span>Figma</span><span class="marquee__dot">●</span>
+        <span>Vercel</span><span class="marquee__dot">●</span>
+        <span>Linear</span><span class="marquee__dot">●</span>
+        <span>Arc</span><span class="marquee__dot">●</span>
+        <span>Framer</span><span class="marquee__dot">●</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Selected Work -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Selected Work</span>
+        <h2 class="section-title">Projects we're <br>proud of</h2>
+      </div>
+      <div class="work__grid">
+        <!-- Project 1 -->
+        <article class="work__card work__card--wide reveal">
+          <div class="work__card-img" style="background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);">
+            <div class="work__card-overlay">
+              <span class="work__card-view">View Project →</span>
+            </div>
+            <div class="work__card-visual">
+              <div class="work__card-shape work__card-shape--1"></div>
+              <div class="work__card-shape work__card-shape--2"></div>
+              <span class="work__card-label">FLUX</span>
+            </div>
+          </div>
+          <div class="work__card-info">
+            <h3 class="work__card-name">Flux Finance</h3>
+            <div class="work__card-meta">
+              <span class="work__card-tag">Web Design</span>
+              <span class="work__card-tag">Development</span>
+              <span class="work__card-year">2025</span>
+            </div>
+          </div>
+        </article>
+        <!-- Project 2 -->
+        <article class="work__card reveal">
+          <div class="work__card-img" style="background: linear-gradient(135deg, #2d1b69, #11998e);">
+            <div class="work__card-overlay">
+              <span class="work__card-view">View Project →</span>
+            </div>
+            <div class="work__card-visual">
+              <div class="work__card-shape work__card-shape--3"></div>
+              <span class="work__card-label">NOMA</span>
+            </div>
+          </div>
+          <div class="work__card-info">
+            <h3 class="work__card-name">Noma Studio</h3>
+            <div class="work__card-meta">
+              <span class="work__card-tag">Branding</span>
+              <span class="work__card-tag">Identity</span>
+              <span class="work__card-year">2025</span>
+            </div>
+          </div>
+        </article>
+        <!-- Project 3 -->
+        <article class="work__card reveal">
+          <div class="work__card-img" style="background: linear-gradient(135deg, #0c0c0c, #434343);">
+            <div class="work__card-overlay">
+              <span class="work__card-view">View Project →</span>
+            </div>
+            <div class="work__card-visual">
+              <div class="work__card-shape work__card-shape--4"></div>
+              <div class="work__card-shape work__card-shape--5"></div>
+              <span class="work__card-label">AERO</span>
+            </div>
+          </div>
+          <div class="work__card-info">
+            <h3 class="work__card-name">Aero Health</h3>
+            <div class="work__card-meta">
+              <span class="work__card-tag">UI/UX</span>
+              <span class="work__card-tag">App Design</span>
+              <span class="work__card-year">2024</span>
+            </div>
+          </div>
+        </article>
+        <!-- Project 4 -->
+        <article class="work__card work__card--wide reveal">
+          <div class="work__card-img" style="background: linear-gradient(135deg, #1f1c2c, #928DAB);">
+            <div class="work__card-overlay">
+              <span class="work__card-view">View Project →</span>
+            </div>
+            <div class="work__card-visual">
+              <div class="work__card-shape work__card-shape--6"></div>
+              <span class="work__card-label">VELA</span>
+            </div>
+          </div>
+          <div class="work__card-info">
+            <h3 class="work__card-name">Vela Commerce</h3>
+            <div class="work__card-meta">
+              <span class="work__card-tag">E-Commerce</span>
+              <span class="work__card-tag">Development</span>
+              <span class="work__card-year">2024</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="work__more reveal">
+        <a href="#" class="btn btn--outline">All Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">What We Do</span>
+        <h2 class="section-title">Services crafted for<br>digital excellence</h2>
+      </div>
+      <div class="services__grid">
+        <div class="service-card reveal">
+          <div class="service-card__number">01</div>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="4" y="8" width="40" height="28" rx="3"/>
+              <line x1="4" y1="40" x2="44" y2="40"/>
+              <circle cx="24" cy="22" r="6"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Web Design</h3>
+          <p class="service-card__desc">Pixel-perfect interfaces that captivate your audience and elevate your brand's digital presence.</p>
+          <ul class="service-card__list">
+            <li>Landing Pages</li>
+            <li>Corporate Websites</li>
+            <li>Web Applications</li>
+            <li>Design Systems</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-card__number">02</div>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M24 4L42 14V34L24 44L6 34V14L24 4Z"/>
+              <path d="M24 4V44"/>
+              <path d="M6 14L42 34"/>
+              <path d="M42 14L6 34"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Branding & Identity</h3>
+          <p class="service-card__desc">Comprehensive brand identities that tell your story and create lasting connections.</p>
+          <ul class="service-card__list">
+            <li>Logo Design</li>
+            <li>Brand Guidelines</li>
+            <li>Visual Identity</li>
+            <li>Brand Strategy</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-card__number">03</div>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M14 8L8 14L14 20"/>
+              <path d="M34 28L40 34L34 40"/>
+              <line x1="28" y1="8" x2="20" y2="40"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Development</h3>
+          <p class="service-card__desc">Clean, performant code that brings designs to life with cutting-edge technologies.</p>
+          <ul class="service-card__list">
+            <li>Frontend Development</li>
+            <li>React / Next.js</li>
+            <li>Headless CMS</li>
+            <li>Performance</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-card__number">04</div>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="24" cy="24" r="20"/>
+              <path d="M24 4C30 12 33 18 33 24C33 30 30 36 24 44"/>
+              <path d="M24 4C18 12 15 18 15 24C15 30 18 36 24 44"/>
+              <line x1="4" y1="24" x2="44" y2="24"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Motion & Animation</h3>
+          <p class="service-card__desc">Dynamic motion design that adds life and personality to your digital products.</p>
+          <ul class="service-card__list">
+            <li>Micro-Interactions</li>
+            <li>Scroll Animations</li>
+            <li>Video Production</li>
+            <li>3D & WebGL</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__inner">
+        <div class="about__text">
+          <span class="section-label reveal">About Grain</span>
+          <h2 class="section-title reveal">We believe great design<br>is born from obsession<br>with <span class="accent-text">detail</span></h2>
+          <p class="about__desc reveal">
+            Founded in 2020, Grain is a boutique creative studio that combines strategic thinking with exceptional craft. We work closely with ambitious brands to create digital experiences that don't just look beautiful — they perform.
+          </p>
+          <p class="about__desc reveal">
+            Every pixel, every interaction, every line of code is intentional. We don't do templates. We don't do shortcuts. We do work that matters.
+          </p>
+        </div>
+        <div class="about__stats">
+          <div class="stat reveal">
+            <span class="stat__number" data-target="87">0</span>
+            <span class="stat__label">Projects Delivered</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat__number" data-target="42">0</span>
+            <span class="stat__label">Happy Clients</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat__number" data-target="12">0</span>
+            <span class="stat__label">Design Awards</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat__number" data-target="5">0</span>
+            <span class="stat__label">Years of Craft</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Testimonials</span>
+        <h2 class="section-title">Words from our<br>partners</h2>
+      </div>
+      <div class="testimonials__slider" id="testimonialSlider">
+        <div class="testimonial active">
+          <blockquote class="testimonial__quote">
+            "Grain transformed our entire digital presence. Their attention to detail is unmatched. The website they built for us increased our conversion rate by 340% in just three months."
+          </blockquote>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">SL</div>
+            <div>
+              <div class="testimonial__name">Sarah Laurent</div>
+              <div class="testimonial__role">CEO, Flux Finance</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial">
+          <blockquote class="testimonial__quote">
+            "Working with Grain felt like having an extension of our team. They understood our vision instantly and delivered beyond what we imagined. Pure creative excellence."
+          </blockquote>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">MK</div>
+            <div>
+              <div class="testimonial__name">Marcus Klein</div>
+              <div class="testimonial__role">Founder, Noma Studio</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial">
+          <blockquote class="testimonial__quote">
+            "The level of craft in Grain's work is extraordinary. Every animation, every interaction — it all feels intentional and premium. They set the bar incredibly high."
+          </blockquote>
+          <div class="testimonial__author">
+            <div class="testimonial__avatar">EW</div>
+            <div>
+              <div class="testimonial__name">Elena Wu</div>
+              <div class="testimonial__role">CPO, Aero Health</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonials__nav reveal">
+        <button class="testimonials__btn" id="prevTestimonial" aria-label="Previous testimonial">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </button>
+        <div class="testimonials__dots" id="testimonialDots">
+          <button class="testimonials__dot active" data-index="0" aria-label="Go to testimonial 1"></button>
+          <button class="testimonials__dot" data-index="1" aria-label="Go to testimonial 2"></button>
+          <button class="testimonials__dot" data-index="2" aria-label="Go to testimonial 3"></button>
+        </div>
+        <button class="testimonials__btn" id="nextTestimonial" aria-label="Next testimonial">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact">
+    <div class="container">
+      <div class="cta__inner reveal">
+        <span class="section-label">Start a Project</span>
+        <h2 class="cta__title">Let's build something<br><span class="accent-text">extraordinary</span></h2>
+        <p class="cta__desc">Ready to elevate your digital presence? Let's talk about your next project and create something the world will remember.</p>
+        <div class="cta__actions">
+          <a href="mailto:hello@grain.studio" class="btn btn--primary btn--large">hello@grain.studio</a>
+          <a href="#" class="btn btn--ghost">Schedule a Call</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="#" class="nav__logo">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+              <circle cx="16" cy="16" r="6" fill="currentColor"/>
+            </svg>
+            <span>Grain</span>
+          </a>
+          <p class="footer__tagline">Crafting digital experiences<br>since 2020.</p>
+        </div>
+        <div class="footer__columns">
+          <div class="footer__col">
+            <h4 class="footer__heading">Navigation</h4>
+            <a href="#work" class="footer__link">Work</a>
+            <a href="#services" class="footer__link">Services</a>
+            <a href="#about" class="footer__link">About</a>
+            <a href="#contact" class="footer__link">Contact</a>
+          </div>
+          <div class="footer__col">
+            <h4 class="footer__heading">Social</h4>
+            <a href="#" class="footer__link">Twitter / X</a>
+            <a href="#" class="footer__link">Instagram</a>
+            <a href="#" class="footer__link">Dribbble</a>
+            <a href="#" class="footer__link">LinkedIn</a>
+          </div>
+          <div class="footer__col">
+            <h4 class="footer__heading">Contact</h4>
+            <a href="mailto:hello@grain.studio" class="footer__link">hello@grain.studio</a>
+            <a href="#" class="footer__link">+33 1 23 45 67 89</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Grain Studio. All rights reserved.</span>
+        <span>Designed with obsession.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
